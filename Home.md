@@ -1,23 +1,34 @@
 # Deep Learning For Automated Planning Wiki
 
-## Papers
+## Talks
+[Julian Schrittwieser – MuZero, Mastering Atari, Go, Chess and Shogi by Planning with a Learned Model](https://www.youtube.com/watch?v=bT877A_kPNM&list=PL92l-Yigsz0vquvIn-SYNZuwY8jG5Thvj&index=1)
 
+## Papers
 Introduces leapfrogging/bootstraping (domain-dependent setting)
-2018 Learning Generalized Reactive Policies Using Deep Neural Networks
-https://www.aaai.org/ocs/index.php/ICAPS/ICAPS18/paper/view/17782/16931
+
+> [Groshev, E., Tamar, A., Goldstein, M., Srivastava, S., & Abbeel, P. (2018, March). Learning generalized reactive policies using deep neural networks. In 2018 AAAI Spring Symposium Series.](https://www.aaai.org/ocs/index.php/ICAPS/ICAPS18/paper/view/17782/16931)
 
 Recent work on learning heuristics that uses leapfrogging (domain-independent)
-2021 Learning Generalized Relational Heuristic Networks for Model-Agnostic Planning
-https://ojs.aaai.org/index.php/AAAI/article/view/16983
+
+> [Karia, R., & Srivastava, S. (2020). Learning generalized relational heuristic networks for model-agnostic planning. arXiv preprint arXiv:2007.06702.](https://ojs.aaai.org/index.php/AAAI/article/view/16983)
 
 Older work on Bootstaping/leapfrogging
-2011 Learning heuristic functions for large state spaces
-https://www.sciencedirect.com/science/article/pii/S0004370211000877?via%3Dihub
 
-Recent work on Curriculum-driven DL:
-2020 Solving Hard AI Planning Instances Using Curriculum-Driven Deep Reinforcement Learning
-https://www.ijcai.org/proceedings/2020/0304.pdf
+> [Arfaee, S. J., Zilles, S., & Holte, R. C. (2011). Learning heuristic functions for large state spaces. Artificial Intelligence, 175(16-17), 2075-2098.](https://www.sciencedirect.com/science/article/pii/S0004370211000877?via%3Dihub)
 
-Disjunctive action landmarks:
-2012 Minimal Landmarks for Optimal Delete-Free Planning
-https://www.aaai.org/ocs/index.php/ICAPS/ICAPS12/paper/view/4700
+Recent work on Curriculum-driven DL
+
+> [Feng, D., Gomes, C. P., & Selman, B. (2020). Solving hard ai planning instances using curriculum-driven deep reinforcement learning. arXiv preprint arXiv:2006.02689.](https://www.ijcai.org/proceedings/2020/0304.pdf)
+
+Disjunctive action landmarks
+
+> [Haslum, P., Slaney, J., & Thiébaux, S. (2012, May). Minimal landmarks for optimal delete-free planning. In Proceedings of the International Conference on Automated Planning and Scheduling (Vol. 22, No. 1).](https://www.aaai.org/ocs/index.php/ICAPS/ICAPS12/paper/view/4700)
+
+Architecture. The second one plus:
+
+> [Ziqi Zhang, Florian Geißer. (2021). Extending Graph Neural Networks for Generalized Stochastic Planning.](https://prl-theworkshop.github.io/prl2021/papers/PRL2021_paper_31.pdf) ([slides](https://prl-theworkshop.github.io/prl2021/slides/PRL2021_slides_31.pdf)) ([video](https://www.youtube.com/watch?v=ATdgDDfHhLE&list=PL92l-Yigsz0u0AtRr67QJ-8gcnReGgzfw&index=2))
+> 
+> [Garg, S., & Bajpai, A. (2020, November). Symbolic network: generalized neural policies for relational MDPs. In International Conference on Machine Learning (pp. 3397-3407). PMLR.](https://arxiv.org/pdf/2002.07375) ([info](http://proceedings.mlr.press/v119/garg20a.html))
+>
+> [Karia, R., & Srivastava, S. (2020). Learning generalized relational heuristic networks for model-agnostic planning. arXiv preprint arXiv:2007.06702.](https://ojs.aaai.org/index.php/ICAPS/article/view/16003/15814) ([video](https://www.youtube.com/watch?v=xozMpMYRwuY))
+
