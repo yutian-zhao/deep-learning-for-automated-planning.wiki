@@ -14,6 +14,8 @@ Recent work on learning heuristics that uses leapfrogging (domain-independent)
 
 Older work on Bootstaping/leapfrogging
 
+> [Arfaee, S. J., Zilles, S., & Holte, R. C. (2010, August). Bootstrap learning of heuristic functions. In Third Annual Symposium on Combinatorial Search.](https://www.aaai.org/ocs/index.php/SOCS/SOCS10/paper/view/2071/)
+>
 > [Arfaee, S. J., Zilles, S., & Holte, R. C. (2011). Learning heuristic functions for large state spaces. Artificial Intelligence, 175(16-17), 2075-2098.](https://www.sciencedirect.com/science/article/pii/S0004370211000877?via%3Dihub)
 
 Recent work on Curriculum-driven DL
