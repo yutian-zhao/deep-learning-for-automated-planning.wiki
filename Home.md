@@ -34,3 +34,10 @@ Architecture. The second one plus:
 >
 > [Karia, R., & Srivastava, S. (2020). Learning generalized relational heuristic networks for model-agnostic planning. arXiv preprint arXiv:2007.06702.](https://ojs.aaai.org/index.php/ICAPS/article/view/16003/15814) ([video](https://www.youtube.com/watch?v=xozMpMYRwuY))
 
+Novelty
+
+> [Singh, A., Lipovetzky, N., Ramirez, M., & Segovia-Aguas, J. (2021, May). Approximate Novelty Search.](https://ojs.aaai.org/index.php/ICAPS/article/download/15980/15791)
+>
+> [Katz, M., Lipovetzky, N., Moshkovich, D., & Tuisov, A. (2017, June). Adapting novelty to classical planning as heuristic search.](https://www.aaai.org/ocs/index.php/ICAPS/ICAPS17/paper/download/15736/15102)
+>
+> [Lipovetzky, N., & Geffner, H. (2012). Width and serialization of classical planning problems.] (https://ebooks.iospress.nl/pdf/doi/10.3233/978-1-61499-098-7-540)
