@@ -40,4 +40,10 @@ Novelty
 >
 > [Katz, M., Lipovetzky, N., Moshkovich, D., & Tuisov, A. (2017, June). Adapting novelty to classical planning as heuristic search.](https://www.aaai.org/ocs/index.php/ICAPS/ICAPS17/paper/download/15736/15102)
 >
-> [Lipovetzky, N., & Geffner, H. (2012). Width and serialization of classical planning problems.] (https://ebooks.iospress.nl/pdf/doi/10.3233/978-1-61499-098-7-540)
+> [Lipovetzky, N., & Geffner, H. (2012). Width and serialization of classical planning problems.](https://ebooks.iospress.nl/pdf/doi/10.3233/978-1-61499-098-7-540) ('Old' Novelty)
+
+Search algorithms
+
+> [Akagi, Y., Kishimoto, A., & Fukunaga, A. (2010, August). On transposition tables for single-agent search and planning: Summary of results.](https://www.aaai.org/ocs/index.php/SOCS/SOCS10/paper/view/2077) (IDA*+transposition table)
+>
+> [Holte, R. C. (2010, August). Common misconceptions concerning heuristic search.](https://www.aaai.org/ocs/index.php/SOCS/SOCS10/paper/view/2073/2500)
