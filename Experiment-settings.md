@@ -1,14 +1,16 @@
-# Goal
+# Experiment setting
+
+## Goal
 Minimizing the time of solving n test problems (include training time).
 
 The heuristic after improvement is better than the original one.
 
-# Parameters
+## Parameters
 Search algorithm: A*, IDA*, GBFS...
 
 Heuristic: STRIPS-HGN, Hff, Hmax, lm-cut, operator counting...
 
-# Training
+## Training
 
 There are 3 possible settings:
 
@@ -24,17 +26,48 @@ Remaining challenge:
 
 2. How to stop the planner smoothly by the time limit.
 
-3. Online learning may be hard to converge.
-
 At the moment, we suppose it's the best to use setting 1 with A* and consistent heuristics to guarantee the goodness and the amount of the training data for the HNN. This can be replaced with other settings for comparison later. Without specifically speaking, we use this setting by default.
 
-# Solving
-The problems are ordered by difficulty (measured by problem sizes or something else) and solved by the planner with a search algorithm and the HNN. The planner detects good data it encounters for learning. In this phase, we value the speed more than the data quality and the amount of data. Thus we suppose it's the best to use GBFS with STRIPS-HGN to speed up the solving while identifying and collecting good data it encounters, which will be passed to STRIPS-HGN for learning in batches.
+## Solving
+The problems are ordered by difficulty (measured by problem sizes or something else) and solved by the planner with a search algorithm and the HNN. The planner detects good data it encounters for learning. Each problem will be given a _t(solve)_time limit or increasing time limit. In this phase, we value the speed more than the data quality and the amount of data. Thus we suppose it's the best to use GBFS with STRIPS-HGN to speed up the solving while identifying and collecting good data it encounters, which will be passed to STRIPS-HGN for learning in batches.
 
-# Learning
-Further train STRIPS-HGN to get better heuristics.
+## Learning
+In this phase, the current HNN are trained based on the collected data. Ideally, this can be done in parallel with solving. However, under the assumption that only one core is available, we need to intervene between solving and learning. 
 
-# （Generating）
+1. Solving is interrupted with learning every time a fixed/automatedly-decided amount of data are collected. Solving is continued with the new HNN. This method is more flexible than 2.
+
+2. The HNN are trained every time a problem is finished (either solved or not).
+
+Remaining challenge
+1. Online learning may be hard to converge.
+
+2. How to detect useful data when a non-optimal search algorithm is used.
+
+## （Generating）
 Generate more problems for self-playing/learning.
 
-# Baseline setting: Self-supervised STRIPS-HGN vs. STRIPS-HGN
+# Evaluation setting
+
+Performance measure:
+
+1. Solving time
+2. Number of solved problems.
+3. Number of expanded nodes.
+
+Notes:
+
+1. Heuristics after solving problems can further be compared.
+2. 'Best' currently means A* for training and GBFS for learning. 
+3. Setting 1 means choosing the first setting for all phases.
+
+Baseline setting: Self-supervised STRIPS-HGN (best) vs. STRIPS-HGN
+
+1. The HNN is trained on a given solvable _k_ problems. This trained HNN will latter solve remaining problem in two way. One is with learning, the other is not. Training time is not included.
+
+2. Both in setting 1.
+
+Self-supervised STRIPS-HGN (A*) vs. A*: doable but not very meaningful.
+
+Self-supervised STRIPS-HGN (GBFS) vs. GBFS: Setting 1. The STRIPS-HGN is expected to be slower. But it should be interesting to observe the quality of the heuristics after solving the problem.
+
+Self-supervised STRIPS-HGN (best) vs. GBFS: Setting 1.
