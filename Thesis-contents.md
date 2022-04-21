@@ -10,13 +10,13 @@ Abstract
 
       Instead of learning heuristics offline, we integrate learning with search, improving the heuristic while searching.
 
-      Instead of training on optimal plans, we extract large amounts of 
+      Instead of training on optimal plans, we extract large amounts of data.
 
       By combining bootstrapping with above contributions, we manage to train a model with more generalizability and scalability. 
 
       While no existing literature explicitly states, our work shows that training on optimal plans is good for learning, at least empirically for graph-structured regression model.
 
-1. Thesis Outline
+   1. Thesis Outline
 1. Background and related work
    1. Planning (concerned with classical planning problems represented in propositional STRIPS (Fikes and Nilsson 1971).)
       1. Representation
