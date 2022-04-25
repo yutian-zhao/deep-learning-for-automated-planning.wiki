@@ -65,5 +65,5 @@ Abstract
       1. Parameter tuning.
    1. Final Remarks
 
-Bibliography
+Bibliography (50-80)
 
