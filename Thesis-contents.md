@@ -28,7 +28,7 @@ Abstract
       1. Architecture
       1. Training STRIPS-HGN
       1. Pros and cons of STRIPS-HGN
-   1. Related works on Learning for Planning (focus on learning for heuristic prediction)
+   1. Related works on Learning for Planning (focus on learning for heuristic prediction and related works in RL)
    1. Machine learning techniques to improve scalability 
       1. Bootstrapping
       1. Leapfrogging
